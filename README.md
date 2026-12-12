@@ -1,59 +1,90 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Yadnyesh Pardeshi</h1>
+# GitHub Profile README — Yadnyesh Pardeshi
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+\<h1 align="center">Hey \<img src="[https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif](https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif)" height="30px" width="30px"> I'm Yadnyesh Pardeshi\</h1>
 
-## 📌 About Me
- <em><em> 𓆩♡𓆪  just a dev with expensive dreams
- 
- ୨୧ turning caffeine into code & chaos
+\<p align="center">
+&#x20; \<img src="[https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif](https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif)" alt="Aesthetic Banner" width="100%" />
+\</p>
 
- ⌗ robotics • AI • late night commits
+\<h3 align="center">   ⚡ Engineering the future, one commit at a time. \</h3>
 
- ⋆｡°✩ building my own universe
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=AI+%26+Robotics+Enthusiast+%F0%9F%A4%96;Automation+%26+EV+Explorer+%F0%9F%9A%80;Building+things+that+feel+impossible+%E2%9C%A8;Less+talk.+More+code.+More+aura.+%F0%9F%96%A4](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=3000\&pause=1000\&color=00F7FF\&center=true\&vCenter=true\&width=600\&lines=AI+%26+Robotics+Enthusiast+%F0%9F%A4%96;Automation+%26+EV+Explorer+%F0%9F%9A%80;Building+things+that+feel+impossible+%E2%9C%A8;Less+talk.+More+code.+More+aura.+%F0%9F%96%A4)" alt="Typing SVG" /> \</p>
+
+---
+
+## 🖤 About Me
+
+- 🎓 2nd Year B.Tech student in **Automation & Robotics**
+- 🤖 Exploring AI, Machine Learning & Intelligent Robotics
+- ⚡ Passionate about EVs, Automation & futuristic technology
+- 🛠️ Building projects that turn imagination into reality
+- 💻 Currently leveling up my coding skills
+- 🌌 Dream big. Build silently. Let the code speak.
+- 🧠 *Still debugging life, not just code.*
+
+> "The future isn't something you wait for. It's something you build."
+
+---
 
 ## 📊 GitHub Stats & Trophies
-<p align="center">
-  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=yadnyesh064"><img src="https://www.gitskins.com/api/section/stats?username=yadnyesh064&theme=github-dark&mode=dark" alt="yadnyesh064's GitHub Stats" width="49%" /></a> -->
-  <img src="https://streak-stats.demolab.com/?user=yadnyesh064&theme=nightowl&hide_border=true&cache_seconds=86400" alt="yadnyesh064's GitHub Streak"  />
-</p>
 
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=yadnyesh064&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=yadnyesh064&theme=github-dark&mode=dark" alt="Yadnyesh Pardeshi's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=yadnyesh064&theme=github-dark&mode=dark" alt="yadnyesh064's Activity Graph" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com/?user=yadnyesh064&theme=nightowl&hide_border=true&cache_seconds=86400](https://streak-stats.demolab.com/?user=yadnyesh064\&theme=nightowl\&hide_border=true\&cache_seconds=86400)" alt="GitHub Streak" />
+\</p>
 
-## 🛠️ Languages & Tools
+\<p align="center">   \<img src="[https://www.gitskins.com/api/section/stats?username=yadnyesh064&theme=github-dark&mode=dark](https://www.gitskins.com/api/section/stats?username=yadnyesh064\&theme=github-dark\&mode=dark)" alt="GitHub Trophies" /> \</p>
 
-> ## Programming Languages
-<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
+\<p align="center">   \<img height="280em" src="[https://www.gitskins.com/api/section/heatmap?username=yadnyesh064&theme=github-dark&mode=dark](https://www.gitskins.com/api/section/heatmap?username=yadnyesh064\&theme=github-dark\&mode=dark)" alt="GitHub Activity Graph" /> \</p>
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+---
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+## 🛠️ Tech Stack
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+### 💻 Programming Languages
 
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg)" alt="Python" width="48" height="48"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg)" alt="Java" width="48" height="48"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg)" alt="C++" width="48" height="48"/> \</p>
 
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
+### 🌐 Frontend
 
-##  Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="[https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg](https://www.linkedin.com/in/yadnyesh-pardeshi-233533389?utm_source=share_via&utm_content=profile&utm_medium=member_android)" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Yadnyesh%20Pardeshi" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg)" alt="React" width="48" height="48"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg)" alt="HTML5" width="48" height="48"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg)" alt="CSS3" width="48" height="48"/> \</p>
 
-<div align="center">
-  <!---->
-</div>
+### ⚙️ Backend & Database
 
-<p align="center"><sub>Yadnyesh Pardeshi</sub></p>
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg)" alt="Node.js" width="48" height="48"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg)" alt="Express" width="48" height="48"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg)" alt="MySQL" width="48" height="48"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg)" alt="MongoDB" width="48" height="48"/>   \<img src="[https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg](https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg)" alt="SQLite" width="48" height="48"/> \</p>
 
-<p align="center"><sub>Yadnyesh Pardeshi · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=yadnyesh064">GitSkins</a></sub></p>
+### 🤖 Robotics & AI
+
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg)" alt="OpenCV" width="48" height="48"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/arduino/arduino-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/arduino/arduino-original.svg)" alt="Arduino" width="48" height="48"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/raspberrypi/raspberrypi-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/raspberrypi/raspberrypi-original.svg)" alt="Raspberry Pi" width="48" height="48"/> \</p>
+
+### 🔧 Tools
+
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg)" alt="Git" width="48" height="48"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg)" alt="GitHub" width="48" height="48"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg)" alt="VS Code" width="48" height="48"/> \</p>
+
+---
+
+## 🚀 Featured Projects
+
+\<p align="center">   \<i>Building futuristic tech with real-world impact.\</i> \</p>
+
+- 🤖 **NEXERA AI** — A futuristic AI desktop assistant
+- 👁️ **VIGIL AI** — Intelligent AI-powered surveillance system
+- ⚡ **ORBIT EV** — Smart hybrid EV concept
+- 🦾 **Robotics Projects** — Exploring automation, embedded systems & intelligent machines
+
+---
+
+## 🌐 Connect With Me
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/yadnyesh-pardeshi-233533389/](https://www.linkedin.com/in/yadnyesh-pardeshi-233533389/)" target="\_blank">     \<img src="[https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg](https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg)" alt="LinkedIn" width="45" height="45"/>   \</a>   \&nbsp;\&nbsp;   \<a href="mailto\:yadnyeshpardeshio64\@gmail.com">     \<img src="[https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg](https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg)" alt="Gmail" width="45" height="45"/>   \</a> \</p>
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/yadnyesh-pardeshi-233533389/](https://www.linkedin.com/in/yadnyesh-pardeshi-233533389/)">     \<b>LinkedIn\</b>   \</a>   \&nbsp; • \&nbsp;   \<a href="mailto\:yadnyeshpardeshio64\@gmail.com">     \<b>Email Me\</b>   \</a> \</p>
+
+---
+
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00f7ff&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0f0c29,50:302b63,100:00f7ff\&height=120\&section=footer)" width="100%"/> \</p>
+
+\<p align="center">   \<b>𓆩♡𓆪 Built different. Coded with passion. Driven by curiosity.\</b> \</p>
+
+\<p align="center">
+&#x20; \<i>「 0% ordinary. 100% aura. 」\</i>
+\</p>
