@@ -3,13 +3,12 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em> 𓆩♡𓆪  just a dev with expensive dreams
-- 
-୨୧ turning caffeine into code & chaos
+ <em><em> 𓆩♡𓆪  just a dev with expensive dreams
+ ୨୧ turning caffeine into code & chaos
 
-⌗ robotics • AI • late night commits
+ ⌗ robotics • AI • late night commits
 
-⋆｡°✩ building my own universe
+ ⋆｡°✩ building my own universe
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
