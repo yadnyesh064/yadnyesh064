@@ -2,8 +2,16 @@
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+## 𓆩♡𓆪 About Me
+- 💡 <em><em>## 
+
+✦ `engineering student` — crafting ideas into reality  
+✦ `AI × robotics` — where logic meets imagination  
+✦ `EV & automation` — driven by futuristic dreams  
+✦ `code • create • evolve` — my daily lore  
+
+<sub>⋆｡°✩ silently building something extraordinary.</sub>
+
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
