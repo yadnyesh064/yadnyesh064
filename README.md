@@ -3,8 +3,6 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 𓆩♡𓆪 About Me
-- 💡 <em><em>## 
-
 ✦ `engineering student` — crafting ideas into reality  
 ✦ `AI × robotics` — where logic meets imagination  
 ✦ `EV & automation` — driven by futuristic dreams  
@@ -29,6 +27,17 @@
   <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=yadnyesh064&theme=github-dark&mode=dark" alt="yadnyesh064's Activity Graph" />
 </p>
 
+## 🚀 Featured Projects
+
+| Project | Description |
+| --- | --- |
+| [Face-detection](https://github.com/yadnyesh064/Face-detection) | Real-time face analytics with MediaPipe, FastAPI and a React dashboard |
+| [Smart-Glasses](https://github.com/yadnyesh064/Smart-Glasses) | Smart glasses project |
+| [biped-robot-lower-body](https://github.com/yadnyesh064/biped-robot-lower-body) | Lower body of a biped robot |
+| [BOINIC-ARM](https://github.com/yadnyesh064/BOINIC-ARM) | Bionic arm project |
+| [Sandip-Foundation](https://github.com/yadnyesh064/Sandip-Foundation) | Sandip Foundation project |
+| [PORTFOLIO](https://github.com/yadnyesh064/PORTFOLIO) | Personal portfolio website |
+
 ## 🛠️ Languages & Tools
 
 > ## Programming Languages
@@ -50,7 +59,7 @@
 <p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
 
 ##  Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/yadnyesh-pardeshi-233533389/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:yadnyeshpardeshi064@gmail.com"view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Yadnyesh%20Pardeshi" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/yadnyesh-pardeshi-233533389/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:yadnyeshpardeshi064@gmail.com?subject=Connecting%20with%20Yadnyesh%20Pardeshi" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
 
 <div align="center">
